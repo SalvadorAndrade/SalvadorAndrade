@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-es-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-es-light.svg">
-  <img alt="Salvador Martínez Andrade — Arquitectura de software y liderazgo técnico. Trayectoria: más de 14 años en tecnología, más de 30 servidores gestionados y sistemas con picos de 180 solicitudes por segundo." src="assets/hero-es-light.svg" width="100%">
+  <img alt="Salvador Martínez Andrade — Arquitectura de software y liderazgo técnico. Trayectoria: más de 19 años en tecnología, más de 30 servidores gestionados y sistemas con picos de 180 solicitudes por segundo." src="assets/hero-es-light.svg" width="100%">
 </picture>
 
 <div align="right"><a href="README.md">English</a> · <strong>Español</strong></div>
@@ -65,6 +65,6 @@ Una colección de diagnósticos de solo lectura para observabilidad de bases de 
 - **Criterio técnico:** elegir la arquitectura más simple que cumpla las restricciones reales.
 - **Entrega:** resultados medibles, criterios de aceptación claros y decisiones documentadas.
 
-[Explorar todos mis repositorios públicos](https://github.com/SalvadorAndrade?tab=repositories)
+[Conecta conmigo en LinkedIn](https://linkedin.com/in/salvador-martinez-andrade-473836145/) · [Explorar todos mis repositorios públicos](https://github.com/SalvadorAndrade?tab=repositories)
 
 <sub>Las cifras de trayectoria corresponden a experiencia histórica, no a benchmarks actuales ni a estadísticas de actividad de GitHub. Consulta el estado de validación de cada proyecto en su repositorio.</sub>

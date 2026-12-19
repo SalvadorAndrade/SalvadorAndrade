@@ -69,13 +69,13 @@ def hero(theme, lang):
     a.append(txt(43,195,l["role"],22,t["cyan"],700))
     a.append(txt(43,220,l["sub"],16,t["muted"]))
     # career highlights, explicitly historical rather than live GitHub stats
-    for i,(value,label) in enumerate([("14+",l["exp"]),("30+",l["infra"]),("180",l["peak"])]):
+    for i,(value,label) in enumerate([("19+",l["exp"]),("30+",l["infra"]),("180",l["peak"])]):
         x=46+i*307
         if i: a.append(line(x-15,254,x-15,301,t["border"],1.2))
         a.append(txt(x,284,value,29,t["text"],700))
         a.append(txt(x+76,265,label,11.7,t["muted"],700,'letter-spacing="0.4"'))
         a.append(line(x+76,279,x+101,279,t["orange"],2))
-    return svg(960,320,f"Salvador Martínez Andrade — {l['role']}; 14+ {l['exp']}, 30+ {l['infra']}, 180 {l['peak']}",''.join(a))
+    return svg(960,320,f"Salvador Martínez Andrade — {l['role']}; 19+ {l['exp']}, 30+ {l['infra']}, 180 {l['peak']}",''.join(a))
 
 def project(theme,lang,data):
     t=themes[theme]

@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-en-light.svg">
-  <img alt="Salvador Martínez Andrade — Software Architecture and Technical Leadership. Career highlights: 14+ years in technology, 30+ servers managed and systems handling peaks of 180 requests per second." src="assets/hero-en-light.svg" width="100%">
+  <img alt="Salvador Martínez Andrade — Software Architecture and Technical Leadership. Career highlights: 19+ years in technology, 30+ servers managed and systems handling peaks of 180 requests per second." src="assets/hero-en-light.svg" width="100%">
 </picture>
 
 <div align="right"><strong>English</strong> · <a href="README.es.md">Español</a></div>
@@ -65,6 +65,6 @@ A collection of read-only diagnostics for AI-assisted database observability, pl
 - **Engineering judgment:** choosing the simplest architecture that meets real constraints.
 - **Delivery:** measurable outcomes, clear acceptance criteria and documented decisions.
 
-[Explore all public repositories](https://github.com/SalvadorAndrade?tab=repositories)
+[Connect on LinkedIn](https://linkedin.com/in/salvador-martinez-andrade-473836145/) · [Explore all public repositories](https://github.com/SalvadorAndrade?tab=repositories)
 
 <sub>Career figures are historical experience highlights, not current benchmarks or GitHub activity statistics. Project maturity varies; check each repository for its validation status.</sub>
